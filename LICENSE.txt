@@ -1,0 +1,20 @@
+YANLO 100 SERIES - Freeware Licence
+
+Copyright (c) 2026 YANLO. All rights reserved.
+
+You may download, install and use YANLO 100 SERIES free of charge, on any
+number of computers, for personal or commercial music production, with no
+time limit. Music and sounds you make with it belong to you.
+
+You may share the unmodified release archive, provided it is free of charge
+and this licence stays with it. You may not sell the software, and you may
+not modify, decompile or redistribute modified copies of it.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+Third-party components
+- JUCE (https://juce.com), used under its own licence terms.
+- VST 3 SDK (Steinberg Media Technologies GmbH). VST is a registered
+  trademark of Steinberg Media Technologies GmbH.
