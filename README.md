@@ -1,36 +1,43 @@
 # YANLO 100 SERIES
 
-A free modular synthesizer instrument for macOS, modelled on mid-1960s West Coast modular systems: two wooden cabinets of patchable modules — oscillators, timing pulse generators, sequencers, envelopes, gates, filters, mixers and spring-style reverb — wired with hanging patch leads.
+A free modular synthesizer instrument for macOS and Windows, modelled on mid-1960s West Coast modular systems: two wooden cabinets of patchable modules — oscillators, timing pulse generators, sequencers, envelopes, gates, filters, mixers and reverb — wired with hanging patch leads.
 
-**Free to download and use. No account, no licence key, no time limit.**
+**Free to download. No account, no licence key, no time limit.**
+
+> **Non-commercial use only — made for fun and for sharing.** If you're interested, come and talk on Instagram: [@yanlo](https://www.instagram.com/yanlo/)
 
 [**Download the latest release**](https://github.com/chowyanlo/yanlo-100-series/releases/latest)
 
-## What's included
+## Downloads
 
-| File | Use it in |
+| File | Contains |
 | --- | --- |
-| `YANLO 100 SERIES.vst3` | Any VST3 host: Ableton Live, Bitwig, Cubase, Reaper, Studio One… |
-| `YANLO 100 SERIES.component` | Audio Unit hosts: Logic Pro, GarageBand, MainStage… |
-| `YANLO 100 SERIES.app` | Standalone, no DAW needed |
+| `YANLO-100-SERIES-0.3.4-macOS.zip` | VST3, Audio Unit (Logic Pro, GarageBand…) and standalone app. macOS 12+, Apple Silicon and Intel |
+| `YANLO-100-SERIES-0.3.4-Windows.zip` | VST3 and standalone app. Windows 10/11, 64-bit |
 
-Requirements: macOS 12 or later, Apple Silicon or Intel (Universal).
+## Install on macOS (no administrator password needed)
 
-## Install (no administrator password needed)
-
-1. Download `YANLO-100-SERIES-0.3.4-macOS.zip` from the release page and double-click it to unzip.
+1. Unzip the download.
 2. In Finder press **⇧⌘G** and go to `~/Library/Audio/Plug-Ins/`.
    - Copy `YANLO 100 SERIES.vst3` into the `VST3` folder.
    - Copy `YANLO 100 SERIES.component` into the `Components` folder.
-   - Put `YANLO 100 SERIES.app` anywhere you like, for example your Applications folder.
-3. The plugin is not notarized by Apple, so macOS marks downloaded copies as quarantined and hosts may refuse to load them. Open **Terminal** and paste:
+   - Put `YANLO 100 SERIES.app` anywhere, for example Applications.
+3. The plugin is not notarized by Apple, so macOS quarantines downloaded copies. Open **Terminal** and paste:
 
    ```bash
    xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/"YANLO 100 SERIES.vst3" ~/Library/Audio/Plug-Ins/Components/"YANLO 100 SERIES.component"
    ```
 
-   For the standalone app, right-click it and choose **Open** the first time (or allow it under System Settings → Privacy & Security).
+   For the standalone app, right-click it and choose **Open** the first time.
 4. Restart your DAW and rescan plugins. It appears as **YANLO 100 SERIES** by **YANLO** (instrument).
+
+## Install on Windows (no administrator password needed)
+
+1. Unzip the download.
+2. Copy the `YANLO 100 SERIES.vst3` folder into your personal VST3 folder: press **Win + R**, paste `%LOCALAPPDATA%\Programs\Common\VST3` and press Enter (create the folder if it doesn't exist).
+   If your DAW doesn't scan that folder, add it as a custom VST3 folder in the DAW's plugin settings — or use any folder you like and add that instead.
+3. Restart your DAW and rescan plugins.
+4. The standalone app `YANLO 100 SERIES.exe` runs from anywhere. It isn't code-signed, so the first time Windows may show "Windows protected your PC": click **More info → Run anyway**.
 
 ## Getting sound
 
@@ -43,40 +50,51 @@ Requirements: macOS 12 or later, Apple Silicon or Intel (Universal).
 
 ---
 
-## 繁體中文
+## 日本語
 
-免費的 macOS 模組合成器樂器，以 1960 年代中期的西岸模組系統為藍本：兩個木機櫃，內有振盪器、時脈產生器、音序器、包絡、閘門、濾波器、混音器和混響，用垂掛的跳線自由接駁。
+1960年代中期のウエストコースト・モジュラーシステムをモデルにした、macOS / Windows 用の無料モジュラーシンセサイザーです。2台の木製キャビネットに、オシレーター、タイミングパルス・ジェネレーター、シーケンサー、エンベロープ、ゲート、フィルター、ミキサー、リバーブなどのモジュールが並び、パッチケーブルで自由に結線できます。
 
-**免費下載使用，毋須帳戶、序號，沒有期限。**
+**無料でダウンロードできます。アカウント・ライセンスキー不要、期限もありません。**
 
-[**下載最新版本**](https://github.com/chowyanlo/yanlo-100-series/releases/latest)
+> **非商用に限ります。楽しみと交流のためのものです。** 興味があれば Instagram でお気軽にどうぞ：[@yanlo](https://www.instagram.com/yanlo/)
 
-### 安裝（毋須管理員密碼）
+[**最新版をダウンロード**](https://github.com/chowyanlo/yanlo-100-series/releases/latest)
 
-1. 在 Release 頁面下載 `YANLO-100-SERIES-0.3.4-macOS.zip`，雙擊解壓。
-2. 在 Finder 按 **⇧⌘G**，前往 `~/Library/Audio/Plug-Ins/`：
-   - 把 `YANLO 100 SERIES.vst3` 放進 `VST3` 資料夾；
-   - 把 `YANLO 100 SERIES.component` 放進 `Components` 資料夾；
-   - `YANLO 100 SERIES.app` 可放在任何位置，例如「應用程式」。
-3. 此插件未經 Apple 公證，macOS 會把下載的檔案標記為隔離，宿主可能拒絕載入。打開「終端機」貼上：
+### macOS へのインストール（管理者パスワード不要）
+
+1. ダウンロードした zip を解凍します。
+2. Finder で **⇧⌘G** を押し、`~/Library/Audio/Plug-Ins/` を開きます。
+   - `YANLO 100 SERIES.vst3` を `VST3` フォルダへコピー。
+   - `YANLO 100 SERIES.component` を `Components` フォルダへコピー。
+   - `YANLO 100 SERIES.app` は「アプリケーション」など任意の場所へ。
+3. Apple の公証を受けていないため、ダウンロードしたファイルは macOS に隔離されます。「ターミナル」を開いて次を貼り付けてください：
 
    ```bash
    xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/"YANLO 100 SERIES.vst3" ~/Library/Audio/Plug-Ins/Components/"YANLO 100 SERIES.component"
    ```
 
-   獨立 App 第一次請按右鍵選「打開」（或在「系統設定 → 私隱與安全性」允許）。
-4. 重新開啟 DAW 並掃描插件，名稱為 **YANLO 100 SERIES**（樂器）。
+   スタンドアロン版は、初回のみ右クリックして「開く」を選んでください。
+4. DAW を再起動してプラグインを再スキャンすると、**YANLO 100 SERIES**（インストゥルメント）として表示されます。
 
-### 出聲
+### Windows へのインストール（管理者パスワード不要）
 
-- 為保護耳朵和喇叭，輸出預設**靜音**，請按右下角 **Enable output**。
-- **Load Mills patch** 載入內置示範；**Clean Patch** 拔走所有跳線。
-- 由輸出插孔拖到輸入插孔即可接線；把插頭拖離輸入可移動或拔除。
+1. ダウンロードした zip を解凍します。
+2. `YANLO 100 SERIES.vst3` フォルダを個人用 VST3 フォルダへコピーします：**Win + R** を押して `%LOCALAPPDATA%\Programs\Common\VST3` を貼り付け、Enter（フォルダがなければ作成してください）。
+   DAW がこのフォルダをスキャンしない場合は、DAW のプラグイン設定でカスタム VST3 フォルダとして追加してください。
+3. DAW を再起動してプラグインを再スキャンします。
+4. スタンドアロン版 `YANLO 100 SERIES.exe` はどこからでも起動できます。コード署名がないため、初回に「Windows によって PC が保護されました」と表示された場合は **詳細情報 → 実行** を選んでください。
+
+### 音を出すには
+
+- 耳とスピーカーを守るため、出力は**ミュート**の状態で始まります。右下の **Enable output** を押してください。
+- **Load Mills patch** で内蔵デモパッチを読み込み、**Clean Patch** ですべてのケーブルを外します。
+- 出力ジャックから入力ジャックへドラッグして結線し、入力からプラグをドラッグすると移動・取り外しができます。
 
 ---
 
-## Terms
+## Terms / 利用条件
 
-See [LICENSE.txt](LICENSE.txt). Provided free of charge, as is, without warranty.
+See [LICENSE.txt](LICENSE.txt). Free for personal, non-commercial use, provided as is, without warranty.
+個人的・非商用の利用に限り無料です。無保証で提供されます。
 
-VST is a registered trademark of Steinberg Media Technologies GmbH. Audio Unit, Logic Pro, GarageBand and macOS are trademarks of Apple Inc. This is an independent project, not affiliated with or endorsed by any manufacturer of the original instruments.
+VST is a registered trademark of Steinberg Media Technologies GmbH. Audio Unit, Logic Pro, GarageBand and macOS are trademarks of Apple Inc. Windows is a trademark of Microsoft Corporation. This is an independent project, not affiliated with or endorsed by any manufacturer of the original instruments.

@@ -1,14 +1,20 @@
-YANLO 100 SERIES - Freeware Licence
+YANLO 100 SERIES - Non-Commercial Freeware Licence
 
 Copyright (c) 2026 YANLO. All rights reserved.
 
-You may download, install and use YANLO 100 SERIES free of charge, on any
-number of computers, for personal or commercial music production, with no
-time limit. Music and sounds you make with it belong to you.
+YANLO 100 SERIES is made for fun and for sharing. You may download, install
+and use it free of charge, on any number of computers, with no time limit,
+for personal and non-commercial purposes only.
 
-You may share the unmodified release archive, provided it is free of charge
-and this licence stays with it. You may not sell the software, and you may
-not modify, decompile or redistribute modified copies of it.
+Commercial use is not permitted without written permission from the author.
+This includes selling or renting the software, bundling it with paid
+products, and using it in paid or commercial work.
+
+You may share the unmodified release archives, provided this is free of
+charge and this licence stays with them. You may not modify, decompile or
+redistribute modified copies of the software.
+
+Interested in anything else? Get in touch on Instagram: @yanlo
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
@@ -18,3 +24,14 @@ Third-party components
 - JUCE (https://juce.com), used under its own licence terms.
 - VST 3 SDK (Steinberg Media Technologies GmbH). VST is a registered
   trademark of Steinberg Media Technologies GmbH.
+
+----------------------------------------------------------------------------
+日本語（参考訳）
+
+YANLO 100 SERIES は楽しみと交流のために作られました。個人的かつ非商用の
+目的に限り、台数・期限の制限なく無料でダウンロード・インストール・使用
+できます。作者の書面による許可なく商用利用することはできません（ソフト
+ウェアの販売・貸与、有料製品への同梱、有償または商用の作品での使用を含み
+ます）。改変していない配布アーカイブは、無料かつ本ライセンスを添付する
+場合に限り共有できます。改変・逆コンパイル・改変版の再配布はできません。
+本ソフトウェアは無保証で提供されます。英語版が優先します。
