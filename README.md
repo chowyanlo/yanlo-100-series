@@ -1,6 +1,6 @@
 # YANLO 100 SERIES
 
-A free **Buchla-inspired** modular synthesizer instrument for macOS and Windows, modelled on the mid-1960s **Buchla 100 series** and West Coast synthesis: model-numbered modules (106, 110, 123, 140, 146, 158, 180, 191…) in two wooden cabinets of patchable modules — oscillators, timing pulse generators, sequencers, envelopes, gates, filters, mixers and reverb — wired with hanging patch leads.
+A free **Buchla-inspired** modular synthesizer instrument for macOS and Windows, modelled on the mid-1960s **Buchla 100 series** and West Coast synthesis: two wooden cabinets of model-numbered modules (106, 110, 123, 140, 146, 158, 180, 191…) — oscillators, timing pulse generators, sequencers, envelopes, gates, filters, mixers and reverb — wired with hanging patch leads.
 
 **Free to download. No account, no licence key, no time limit.**
 
