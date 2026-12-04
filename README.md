@@ -1,6 +1,6 @@
 # YANLO 100 SERIES
 
-A free modular synthesizer instrument for macOS and Windows, modelled on mid-1960s West Coast modular systems: two wooden cabinets of patchable modules — oscillators, timing pulse generators, sequencers, envelopes, gates, filters, mixers and reverb — wired with hanging patch leads.
+A free **Buchla-inspired** modular synthesizer instrument for macOS and Windows, modelled on the mid-1960s **Buchla 100 series** and West Coast synthesis: model-numbered modules (106, 110, 123, 140, 146, 158, 180, 191…) in two wooden cabinets of patchable modules — oscillators, timing pulse generators, sequencers, envelopes, gates, filters, mixers and reverb — wired with hanging patch leads.
 
 **Free to download. No account, no licence key, no time limit.**
 
@@ -54,7 +54,7 @@ A free modular synthesizer instrument for macOS and Windows, modelled on mid-196
 
 ## 日本語
 
-1960年代中期のウエストコースト・モジュラーシステムをモデルにした、macOS / Windows 用の無料モジュラーシンセサイザーです。2台の木製キャビネットに、オシレーター、タイミングパルス・ジェネレーター、シーケンサー、エンベロープ、ゲート、フィルター、ミキサー、リバーブなどのモジュールが並び、パッチケーブルで自由に結線できます。
+1960年代中期の **Buchla 100 シリーズ**とウエストコースト・シンセシスにインスパイアされた、macOS / Windows 用の無料モジュラーシンセサイザーです。106・110・123・140・146・158・180・191 などの型番付きモジュールを再現しています。2台の木製キャビネットに、オシレーター、タイミングパルス・ジェネレーター、シーケンサー、エンベロープ、ゲート、フィルター、ミキサー、リバーブなどのモジュールが並び、パッチケーブルで自由に結線できます。
 
 **無料でダウンロードできます。アカウント・ライセンスキー不要、期限もありません。**
 
@@ -99,4 +99,4 @@ A free modular synthesizer instrument for macOS and Windows, modelled on mid-196
 See [LICENSE.txt](LICENSE.txt). Free for personal, non-commercial use, provided as is, without warranty.
 個人的・非商用の利用に限り無料です。無保証で提供されます。
 
-VST is a registered trademark of Steinberg Media Technologies GmbH. Audio Unit, Logic Pro, GarageBand and macOS are trademarks of Apple Inc. Windows is a trademark of Microsoft Corporation. This is an independent project, not affiliated with or endorsed by any manufacturer of the original instruments.
+VST is a registered trademark of Steinberg Media Technologies GmbH. Audio Unit, Logic Pro, GarageBand and macOS are trademarks of Apple Inc. Windows is a trademark of Microsoft Corporation. Buchla is a trademark of its respective owner; the name is used only to describe the instruments that inspired this project. YANLO 100 SERIES is an independent project, not affiliated with or endorsed by Buchla & Associates or any manufacturer of the original instruments.
