@@ -8,6 +8,8 @@ A free modular synthesizer instrument for macOS and Windows, modelled on mid-196
 
 [**Download the latest release**](https://github.com/chowyanlo/yanlo-100-series/releases/latest)
 
+![YANLO 100 SERIES — two cabinets of patchable modules](docs/screenshot.jpg)
+
 ## Downloads
 
 | File | Contains |
