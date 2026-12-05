@@ -4,7 +4,7 @@ A free **Buchla-inspired** modular synthesizer instrument for macOS and Windows,
 
 **Free to download. No account, no licence key, no time limit.**
 
-> **Non-commercial use only — made for fun and for sharing.** If you're interested, come and talk on Instagram: [@yanlo](https://www.instagram.com/yanlo/)
+> **Non-commercial use only — made for fun and for sharing.** If you're interested, come and talk on Instagram: [@yanlo](https://www.instagram.com/yanlooncanvas/)
 
 [**Download the latest release**](https://github.com/chowyanlo/yanlo-100-series/releases/latest)
 
@@ -58,7 +58,7 @@ A free **Buchla-inspired** modular synthesizer instrument for macOS and Windows,
 
 **無料でダウンロードできます。アカウント・ライセンスキー不要、期限もありません。**
 
-> **非商用に限ります。楽しみと交流のためのものです。** 興味があれば Instagram でお気軽にどうぞ：[@yanlo](https://www.instagram.com/yanlo/)
+> **非商用に限ります。楽しみと交流のためのものです。** 興味があれば Instagram でお気軽にどうぞ：[@yanlo](https://www.instagram.com/yanlooncanvas/)
 
 [**最新版をダウンロード**](https://github.com/chowyanlo/yanlo-100-series/releases/latest)
 
